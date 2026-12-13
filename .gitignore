@@ -1,0 +1,15 @@
+# Containerlab generated directories and state
+clab-*/
+*.clab.yml.bak
+.*.bak
+.state.clab.yaml
+.tls/
+topology-data.json
+ansible-inventory.yml
+nornir-simple-inventory.yml
+
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+*~
