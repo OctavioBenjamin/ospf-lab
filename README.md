@@ -51,6 +51,8 @@ sudo ip link add br-hosts type bridge && sudo ip link set br-hosts up
 sudo containerlab deploy -t lab.clab.yml
 ```
 
+![Despliegue con Containerlab](img/containerlab-deploy.png)
+
 ## Verificación
 
 ### Vecinos OSPF y tabla de enrutamiento
@@ -59,6 +61,8 @@ sudo containerlab deploy -t lab.clab.yml
 docker exec -it clab-lab-ospf-router-ext-2 vtysh -c "show ip ospf neighbor"
 docker exec -it clab-lab-ospf-router-ext-2 vtysh -c "show ip route"
 ```
+
+![Vecinos OSPF en FRRouting](img/ospf-neighbors.png)
 
 ### Conectividad extremo a extremo
 
